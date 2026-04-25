@@ -2,9 +2,9 @@
   "mcp": {
     "servers": {
       "f1-fantasy": {
-        "command": "C:\\Users\\kubof\\Coding\\F1-fantasy\\f1-fantasy-mcp\\.venv\\Scripts\\python.exe",
+        "command": "python",
         "args": [
-          "C:\\Users\\kubof\\Coding\\F1-fantasy\\f1-fantasy-mcp\\server.py"
+          "server.py"
         ]
       }
     }
